@@ -185,7 +185,7 @@ module Idml
 
     def self.write_to_zip(parts, output_path)
       with_mimetype_tempfile(parts[MIMETYPE_ENTRY]) do |mimetype_path|
-        Zip::File.open(output_path, Zip::File::CREATE) do |zip_file|
+        Zip::File.open(output_path, create: true) do |zip_file|
           write_mimetype(zip_file, mimetype_path)
           write_remaining_parts(zip_file, parts)
         end
