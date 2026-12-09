@@ -5,7 +5,7 @@ source "https://rubygems.org"
 gemspec
 
 gem "logger"
-gem "lutaml-model", "~> 0.8.0"
+gem "lutaml", "~> 0.12.0"
 gem "pdfrb", "~> 0.7"
 gem "rake"
 gem "rspec"
